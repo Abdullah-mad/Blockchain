@@ -18,7 +18,8 @@ contract CallCaller {
         external returns (bool success, uint256 returnedNumber)
     {
         require(target.code.length > 0, "Target must be a contract");
-        (success, bytes memory result) =
+        bytes memory result;
+        (success, result) =
             target.call(abi.encodeWithSelector(CallTarget.setNumber.selector, newNumber));
         if (!success) {
             assembly { revert(add(result, 32), mload(result)) }
