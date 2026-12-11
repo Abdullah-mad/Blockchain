@@ -28,4 +28,39 @@ This repository contains the 21 assignments from the supplied **Blockchain & Sma
 
 ## Notes
 
-Assignment briefs are stored in `assignments/`. Initial Solidity implementations are being added under `contracts/`. Some assignments require multiple contracts, external protocol integrations, and automated tests; implementation and verification are being completed in stages. Do not treat an untested contract as production-ready.
+Assignment briefs are stored in `assignments/`; Solidity sources are in `contracts/`.
+
+## Current Solidity sources
+
+- `02-SimpleStorageWithEvent.sol`
+- `03-FundMe.sol`
+- `04-AbdullahToken.sol`
+- `05-SimpleNFT.sol`
+- `06-MyNFT.sol` and `06-TokenToNFT.sol`
+- `07-Factory.sol`
+- `08-FoundryCounter.sol`
+- `10-MultisigWallet.sol`
+- `11-EIP191Verifier.sol`
+- `12-EIP712PaymentVerifier.sol`
+- `13-EIP3009Token.sol`
+- `14-CallDemo.sol`
+- `15-DelegateCallDemo.sol`
+- `16-UUPSCounterV1.sol` and `16-UUPSCounterV2.sol`
+- `17-WETH.sol`
+- `21-CustomCrossChainBridge.sol`
+
+Assignment 1 is primarily a Bitcoin/Ethereum network-concepts exercise, so it needs a written transaction trace rather than a Solidity contract. Assignments 9, 18, 19, and 20 still need their Chainlink/stablecoin implementations. Automated tests and full end-to-end verification are also still in progress.
+
+## Foundry setup
+
+This project targets Solidity 0.8.24 and OpenZeppelin Contracts 5.6.1.
+
+```bash
+forge install foundry-rs/forge-std
+forge install OpenZeppelin/openzeppelin-contracts@v5.6.1
+forge install OpenZeppelin/openzeppelin-contracts-upgradeable@v5.6.1
+forge build
+forge test -vv
+```
+
+Do not treat a contract as verified until `forge build` and its tests pass in your local environment.
