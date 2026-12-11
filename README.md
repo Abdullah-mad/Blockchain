@@ -28,4 +28,4 @@ This repository contains the 21 assignments from the supplied **Blockchain & Sma
 
 ## Notes
 
-Each Markdown file contains the corresponding assignment brief as provided in the assignment list. These files organize the requirements; they do not contain completed Solidity implementations or test results.
+Assignment briefs are stored in `assignments/`. Initial Solidity implementations are being added under `contracts/`. Some assignments require multiple contracts, external protocol integrations, and automated tests; implementation and verification are being completed in stages. Do not treat an untested contract as production-ready.
